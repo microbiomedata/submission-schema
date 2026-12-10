@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10, <4"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -1273,7 +1273,7 @@ wheels = [
 
 [[package]]
 name = "nmdc-schema"
-version = "11.26.0"
+version = "11.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1291,9 +1291,9 @@ dependencies = [
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/dc/745888920928c5fdfce096e0377318975f07d09364563e9ffee3ef83caf1/nmdc_schema-11.26.0.tar.gz", hash = "sha256:016e1a2e8068449f1a3b7c398206ad7e535f718ce32709987ecbe8a3177b31d1", size = 914079, upload-time = "2026-11-11T04:13:24.364Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/3c/0f14e20c71382c03ecff2846c5c2027f5b80c50fbecae7cb7ec286991887/nmdc_schema-11.27.0.tar.gz", hash = "sha256:bcd2cb786fd437c37aa58a7e7ba2b88447c73fe50510dee69d8a7ae7925817a9", size = 914119, upload-time = "2026-12-10T06:05:42.506Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/14/8e/7fc262f94f14d8fe59988525cb485c5990d67c5c28117e8fb33a720357e8/nmdc_schema-11.26.0-py3-none-any.whl", hash = "sha256:e0b3fcd9b56d097ec2a39a681696fd0e17066c392ba29bf0f17c4236d38cb1b7", size = 1008056, upload-time = "2026-11-11T04:13:22.356Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/82/6b068fb0ed46b28f63fce57d6a928bf8e9846e5d6e106aeb8961d37cb35d/nmdc_schema-11.27.0-py3-none-any.whl", hash = "sha256:09af2adb80688aa149263eb42f9b17840c7a18929feacede28e418449f98296b", size = 1008515, upload-time = "2026-12-10T06:05:40.739Z" },
 ]
 
 [[package]]
@@ -1339,7 +1339,7 @@ dev = [
     { name = "linkml", specifier = ">=1.9.4,<2" },
     { name = "mkdocs-material", specifier = ">=9.1.2,<10" },
     { name = "mkdocs-mermaid2-plugin", specifier = ">=1.1.0,<2" },
-    { name = "nmdc-schema", specifier = "==11.26.0" },
+    { name = "nmdc-schema", specifier = "==11.27.0" },
     { name = "pydantic", specifier = ">=2.11.7,<3" },
     { name = "pytest", specifier = ">=9.0.0,<10" },
     { name = "pyyaml", specifier = ">=6.0.2,<7" },
