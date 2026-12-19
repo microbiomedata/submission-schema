@@ -10,7 +10,7 @@
   "private": true,
   "devDependencies": {
     "linkml-runtime": "0.2.0",
-    "vite": "3.0.4",
+    "vite": "6.4.6",
     "vite-plugin-live-reload": "^3.0.2"
   },
   "dependencies": {
