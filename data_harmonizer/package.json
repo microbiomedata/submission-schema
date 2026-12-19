@@ -14,7 +14,7 @@
     "vite-plugin-live-reload": "^3.0.2"
   },
   "dependencies": {
-    "@microbiomedata/data-harmonizer": "1.7.0",
+    "@microbiomedata/data-harmonizer": "1.8.0",
     "bootstrap": "4.3.1",
     "jquery": "3.5.1",
     "popper.js": "1.16.1"
